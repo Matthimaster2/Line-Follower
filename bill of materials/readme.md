@@ -17,3 +17,4 @@
 |         12| schakelaar   | MTS-203 6-Pin|Nieuw|0.85|  1    |    0.85     |
 |         13| wago   | 3x3 en 1x5 |recup|  0.0  |  4    |    0     |
 |         14| Bout/moer  | 2xM3 en 1xM4 |recup|  0.0  |  3    |    0     |
+|         15| Batterijhouder  | 18650 battery holder |nieuw|  1  |  1    |    1    |
